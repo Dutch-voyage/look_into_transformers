@@ -1,0 +1,447 @@
+{
+  "vocab_size": 100,
+  "vocabulary": [
+    "-",
+    "</w>",
+    "a",
+    "ab",
+    "al",
+    "al</w>",
+    "an",
+    "ar",
+    "atio",
+    "ation</w>",
+    "b",
+    "bro",
+    "brown</w>",
+    "c",
+    "ce",
+    "ch",
+    "d",
+    "d</w>",
+    "de",
+    "do",
+    "e",
+    "e</w>",
+    "en",
+    "er",
+    "er</w>",
+    "f",
+    "fo",
+    "for",
+    "fox",
+    "fox</w>",
+    "g",
+    "g</w>",
+    "ge</w>",
+    "gen",
+    "h",
+    "i",
+    "ic",
+    "in",
+    "ing</w>",
+    "is</w>",
+    "iz",
+    "j",
+    "jum",
+    "jump",
+    "jumps</w>",
+    "k",
+    "l",
+    "la",
+    "laz",
+    "lazy</w>",
+    "le",
+    "lear",
+    "learning</w>",
+    "m",
+    "mo",
+    "mode",
+    "model",
+    "models</w>",
+    "n",
+    "n</w>",
+    "ning</w>",
+    "o",
+    "or",
+    "ov",
+    "over</w>",
+    "p",
+    "p</w>",
+    "pro",
+    "q",
+    "qu",
+    "quic",
+    "quick",
+    "quick</w>",
+    "r",
+    "re",
+    "ro",
+    "s",
+    "s</w>",
+    "t",
+    "t</w>",
+    "te",
+    "th",
+    "the</w>",
+    "ti",
+    "tio",
+    "to",
+    "tr",
+    "tran",
+    "trans",
+    "tu",
+    "tur",
+    "u",
+    "um",
+    "v",
+    "w",
+    "wn</w>",
+    "x",
+    "y",
+    "y</w>",
+    "z"
+  ],
+  "merges": [
+    [
+      "s",
+      "</w>"
+    ],
+    [
+      "e",
+      "</w>"
+    ],
+    [
+      "i",
+      "n"
+    ],
+    [
+      "a",
+      "n"
+    ],
+    [
+      "g",
+      "</w>"
+    ],
+    [
+      "e",
+      "n"
+    ],
+    [
+      "n",
+      "</w>"
+    ],
+    [
+      "e",
+      "r"
+    ],
+    [
+      "in",
+      "g</w>"
+    ],
+    [
+      "t",
+      "i"
+    ],
+    [
+      "a",
+      "r"
+    ],
+    [
+      "d",
+      "e"
+    ],
+    [
+      "t",
+      "h"
+    ],
+    [
+      "f",
+      "o"
+    ],
+    [
+      "ti",
+      "o"
+    ],
+    [
+      "th",
+      "e</w>"
+    ],
+    [
+      "i",
+      "c"
+    ],
+    [
+      "r",
+      "o"
+    ],
+    [
+      "er",
+      "</w>"
+    ],
+    [
+      "d",
+      "</w>"
+    ],
+    [
+      "t",
+      "r"
+    ],
+    [
+      "m",
+      "o"
+    ],
+    [
+      "y",
+      "</w>"
+    ],
+    [
+      "i",
+      "s</w>"
+    ],
+    [
+      "t",
+      "</w>"
+    ],
+    [
+      "a",
+      "tio"
+    ],
+    [
+      "l",
+      "e"
+    ],
+    [
+      "n",
+      "ing</w>"
+    ],
+    [
+      "t",
+      "e"
+    ],
+    [
+      "t",
+      "u"
+    ],
+    [
+      "g",
+      "e</w>"
+    ],
+    [
+      "mo",
+      "de"
+    ],
+    [
+      "mode",
+      "l"
+    ],
+    [
+      "model",
+      "s</w>"
+    ],
+    [
+      "i",
+      "z"
+    ],
+    [
+      "q",
+      "u"
+    ],
+    [
+      "qu",
+      "ic"
+    ],
+    [
+      "quic",
+      "k"
+    ],
+    [
+      "quick",
+      "</w>"
+    ],
+    [
+      "w",
+      "n</w>"
+    ],
+    [
+      "fo",
+      "x"
+    ],
+    [
+      "fox",
+      "</w>"
+    ],
+    [
+      "u",
+      "m"
+    ],
+    [
+      "l",
+      "a"
+    ],
+    [
+      "la",
+      "z"
+    ],
+    [
+      "laz",
+      "y</w>"
+    ],
+    [
+      "d",
+      "o"
+    ],
+    [
+      "p",
+      "ro"
+    ],
+    [
+      "a",
+      "l"
+    ],
+    [
+      "al",
+      "</w>"
+    ],
+    [
+      "c",
+      "h"
+    ],
+    [
+      "le",
+      "ar"
+    ],
+    [
+      "lear",
+      "ning</w>"
+    ],
+    [
+      "g",
+      "en"
+    ],
+    [
+      "tu",
+      "r"
+    ],
+    [
+      "c",
+      "e"
+    ],
+    [
+      "tr",
+      "an"
+    ],
+    [
+      "tran",
+      "s"
+    ],
+    [
+      "fo",
+      "r"
+    ],
+    [
+      "p",
+      "</w>"
+    ],
+    [
+      "atio",
+      "n</w>"
+    ],
+    [
+      "t",
+      "o"
+    ],
+    [
+      "o",
+      "r"
+    ],
+    [
+      "r",
+      "e"
+    ],
+    [
+      "a",
+      "b"
+    ],
+    [
+      "b",
+      "ro"
+    ],
+    [
+      "bro",
+      "wn</w>"
+    ],
+    [
+      "j",
+      "um"
+    ],
+    [
+      "jum",
+      "p"
+    ],
+    [
+      "jump",
+      "s</w>"
+    ],
+    [
+      "o",
+      "v"
+    ],
+    [
+      "ov",
+      "er</w>"
+    ]
+  ],
+  "word_frequencies": {
+    "the": 5,
+    "is": 4,
+    "models": 4,
+    "quick": 3,
+    "fox": 3,
+    "lazy": 3,
+    "learning": 3,
+    "brown": 2,
+    "jumps": 2,
+    "over": 2,
+    "dog": 2,
+    "and": 2,
+    "language": 2,
+    "tokenization": 2,
+    "-": 2,
+    "a": 1,
+    "dogs": 1,
+    "in": 1,
+    "summer": 1,
+    "but": 1,
+    "programming": 1,
+    "fun": 1,
+    "educational": 1,
+    "machine": 1,
+    "artificial": 1,
+    "intelligence": 1,
+    "natural": 1,
+    "processing": 1,
+    "with": 1,
+    "transformers": 1,
+    "deep": 1,
+    "for": 1,
+    "text": 1,
+    "generation": 1,
+    "an": 1,
+    "important": 1,
+    "preprocessing": 1,
+    "step": 1,
+    "byte": 1,
+    "pair": 1,
+    "encoding": 1,
+    "reduces": 1,
+    "vocabulary": 1,
+    "size": 1,
+    "subword": 1,
+    "handles": 1,
+    "unknown": 1,
+    "words": 1,
+    "transformer": 1,
+    "architecture": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "model_name": "Qwen2.5-0.5B",
+  "input_text": "Hello world",
+  "tokens": [
+    "Hello",
+    "\u0120world"
+  ],
+  "num_tokens": 2,
+  "total_matrices": 336,
+  "num_layers": 24,
+  "num_heads_per_layer": 14,
+  "matrix_shape": [
+    2,
+    2
+  ],
+  "extraction_timestamp": "2025-08-03T11:20:19.442192"
+}

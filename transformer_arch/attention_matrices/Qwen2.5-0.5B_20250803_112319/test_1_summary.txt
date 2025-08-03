@@ -1,0 +1,12 @@
+Attention Matrices Summary
+=========================
+
+Model: Qwen2.5-0.5B
+Input: 'The cat sat on the mat'
+Tokens: The Ġcat Ġsat Ġon Ġthe Ġmat
+Number of tokens: 6
+Total matrices: 336
+Layers: 24
+Heads per layer: 14
+Matrix shape: (6, 6)
+Saved at: 2025-08-03T11:24:33.336096

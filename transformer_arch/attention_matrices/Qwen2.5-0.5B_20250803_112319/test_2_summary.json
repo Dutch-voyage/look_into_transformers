@@ -1,0 +1,22 @@
+{
+  "model_name": "Qwen2.5-0.5B",
+  "input_text": "Artificial intelligence will rule the world",
+  "tokens": [
+    "Art",
+    "ificial",
+    "\u0120intelligence",
+    "\u0120will",
+    "\u0120rule",
+    "\u0120the",
+    "\u0120world"
+  ],
+  "num_tokens": 7,
+  "total_matrices": 336,
+  "num_layers": 24,
+  "num_heads_per_layer": 14,
+  "matrix_shape": [
+    7,
+    7
+  ],
+  "extraction_timestamp": "2025-08-03T11:27:36.433902"
+}

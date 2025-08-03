@@ -1,0 +1,12 @@
+Attention Matrices Summary
+=========================
+
+Model: Qwen2.5-0.5B
+Input: 'Hello world'
+Tokens: Hello Ġworld
+Number of tokens: 2
+Total matrices: 336
+Layers: 24
+Heads per layer: 14
+Matrix shape: (2, 2)
+Saved at: 2025-08-03T11:20:19.442192

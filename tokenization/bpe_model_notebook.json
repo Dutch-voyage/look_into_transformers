@@ -1,0 +1,385 @@
+{
+  "vocab_size": 60,
+  "vocabulary": [
+    "</w>",
+    "a",
+    "an",
+    "at",
+    "ati",
+    "atio",
+    "b",
+    "c",
+    "d",
+    "do",
+    "e",
+    "e</w>",
+    "en",
+    "er",
+    "er</w>",
+    "f",
+    "fo",
+    "fox",
+    "fox</w>",
+    "g",
+    "g</w>",
+    "h",
+    "i",
+    "ic",
+    "in",
+    "ing</w>",
+    "is</w>",
+    "j",
+    "k",
+    "l",
+    "la",
+    "laz",
+    "lazy</w>",
+    "m",
+    "n",
+    "n</w>",
+    "o",
+    "p",
+    "q",
+    "qu",
+    "quic",
+    "quick",
+    "quick</w>",
+    "r",
+    "ro",
+    "s",
+    "s</w>",
+    "t",
+    "t</w>",
+    "th",
+    "the</w>",
+    "u",
+    "um",
+    "v",
+    "w",
+    "wn</w>",
+    "x",
+    "y",
+    "y</w>",
+    "z"
+  ],
+  "merges": [
+    {
+      "pair": [
+        "s",
+        "</w>"
+      ],
+      "merged": "s</w>",
+      "freq": 12
+    },
+    {
+      "pair": [
+        "e",
+        "</w>"
+      ],
+      "merged": "e</w>",
+      "freq": 9
+    },
+    {
+      "pair": [
+        "n",
+        "</w>"
+      ],
+      "merged": "n</w>",
+      "freq": 9
+    },
+    {
+      "pair": [
+        "g",
+        "</w>"
+      ],
+      "merged": "g</w>",
+      "freq": 8
+    },
+    {
+      "pair": [
+        "i",
+        "n"
+      ],
+      "merged": "in",
+      "freq": 8
+    },
+    {
+      "pair": [
+        "in",
+        "g</w>"
+      ],
+      "merged": "ing</w>",
+      "freq": 6
+    },
+    {
+      "pair": [
+        "a",
+        "n"
+      ],
+      "merged": "an",
+      "freq": 6
+    },
+    {
+      "pair": [
+        "t",
+        "h"
+      ],
+      "merged": "th",
+      "freq": 5
+    },
+    {
+      "pair": [
+        "r",
+        "o"
+      ],
+      "merged": "ro",
+      "freq": 5
+    },
+    {
+      "pair": [
+        "f",
+        "o"
+      ],
+      "merged": "fo",
+      "freq": 5
+    },
+    {
+      "pair": [
+        "e",
+        "r"
+      ],
+      "merged": "er",
+      "freq": 5
+    },
+    {
+      "pair": [
+        "a",
+        "t"
+      ],
+      "merged": "at",
+      "freq": 5
+    },
+    {
+      "pair": [
+        "e",
+        "n"
+      ],
+      "merged": "en",
+      "freq": 5
+    },
+    {
+      "pair": [
+        "th",
+        "e</w>"
+      ],
+      "merged": "the</w>",
+      "freq": 4
+    },
+    {
+      "pair": [
+        "i",
+        "c"
+      ],
+      "merged": "ic",
+      "freq": 4
+    },
+    {
+      "pair": [
+        "l",
+        "a"
+      ],
+      "merged": "la",
+      "freq": 4
+    },
+    {
+      "pair": [
+        "y",
+        "</w>"
+      ],
+      "merged": "y</w>",
+      "freq": 4
+    },
+    {
+      "pair": [
+        "i",
+        "s</w>"
+      ],
+      "merged": "is</w>",
+      "freq": 4
+    },
+    {
+      "pair": [
+        "at",
+        "i"
+      ],
+      "merged": "ati",
+      "freq": 4
+    },
+    {
+      "pair": [
+        "ati",
+        "o"
+      ],
+      "merged": "atio",
+      "freq": 4
+    },
+    {
+      "pair": [
+        "q",
+        "u"
+      ],
+      "merged": "qu",
+      "freq": 3
+    },
+    {
+      "pair": [
+        "qu",
+        "ic"
+      ],
+      "merged": "quic",
+      "freq": 3
+    },
+    {
+      "pair": [
+        "quic",
+        "k"
+      ],
+      "merged": "quick",
+      "freq": 3
+    },
+    {
+      "pair": [
+        "quick",
+        "</w>"
+      ],
+      "merged": "quick</w>",
+      "freq": 3
+    },
+    {
+      "pair": [
+        "w",
+        "n</w>"
+      ],
+      "merged": "wn</w>",
+      "freq": 3
+    },
+    {
+      "pair": [
+        "fo",
+        "x"
+      ],
+      "merged": "fox",
+      "freq": 3
+    },
+    {
+      "pair": [
+        "fox",
+        "</w>"
+      ],
+      "merged": "fox</w>",
+      "freq": 3
+    },
+    {
+      "pair": [
+        "u",
+        "m"
+      ],
+      "merged": "um",
+      "freq": 3
+    },
+    {
+      "pair": [
+        "er",
+        "</w>"
+      ],
+      "merged": "er</w>",
+      "freq": 3
+    },
+    {
+      "pair": [
+        "la",
+        "z"
+      ],
+      "merged": "laz",
+      "freq": 3
+    },
+    {
+      "pair": [
+        "laz",
+        "y</w>"
+      ],
+      "merged": "lazy</w>",
+      "freq": 3
+    },
+    {
+      "pair": [
+        "d",
+        "o"
+      ],
+      "merged": "do",
+      "freq": 3
+    },
+    {
+      "pair": [
+        "t",
+        "</w>"
+      ],
+      "merged": "t</w>",
+      "freq": 3
+    }
+  ],
+  "word_frequencies": {
+    "the": 4,
+    "is": 4,
+    "quick": 3,
+    "fox": 3,
+    "lazy": 3,
+    "brown": 2,
+    "jumps": 2,
+    "over": 2,
+    "dog": 2,
+    "and": 2,
+    "learning": 2,
+    "tokenization": 2,
+    "a": 1,
+    "dogs": 1,
+    "in": 1,
+    "summer": 1,
+    "but": 1,
+    "programming": 1,
+    "fun": 1,
+    "educational": 1,
+    "machine": 1,
+    "artificial": 1,
+    "intelligence": 1,
+    "natural": 1,
+    "language": 1,
+    "processing": 1,
+    "with": 1,
+    "transformers": 1,
+    "deep": 1,
+    "models": 1,
+    "for": 1,
+    "text": 1,
+    "generation": 1,
+    "an": 1,
+    "important": 1,
+    "preprocessing": 1,
+    "step": 1,
+    "byte": 1,
+    "pair": 1,
+    "encoding": 1,
+    "reduces": 1,
+    "vocabulary": 1,
+    "size": 1,
+    "subword": 1,
+    "handles": 1,
+    "unknown": 1,
+    "words": 1
+  },
+  "corpus_stats": {
+    "total_sentences": 10,
+    "total_unique_words": 47,
+    "total_characters": 26
+  }
+}
